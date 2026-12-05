@@ -40,7 +40,28 @@ function countLighterSessions(
   return 0
 }
 
-const sameWeight = (a: number, b: number): boolean => Math.abs(f(a - b)) <= EngineDefaults.WEIGHT_EPSILON
+/**
+ * 1 when the newest session is the first to go to a lower weight and missed the target, so it is not used as
+ * the reference yet; a second session at a lower weight makes the drop real. Only when the session before it
+ * was within the lighter-session window, like a bad day and not a return from a break.
+ */
+function countHeldDrop(
+  sessions: EngineSet[][],
+  targetReps: number,
+  topSetOf: (session: EngineSet[]) => EngineSet | undefined,
+): number {
+  const newest = sessions[0]
+  const previous = sessions[1]
+  if (!newest || !previous) return 0
+  const newestTop = topSetOf(newest)
+  const previousTop = topSetOf(previous)
+  if (!newestTop || !previousTop) return 0
+  const isLower = newestTop.weight < f(previousTop.weight - EngineDefaults.WEIGHT_EPSILON)
+  const gap = Math.min(...newest.map((s) => s.timestamp)) - Math.max(...previous.map((s) => s.timestamp))
+  return isLower && newestTop.reps < targetReps && gap <= EngineDefaults.LIGHTER_SESSION_WINDOW_MS ? 1 : 0
+}
+
+const sameWeight =(a: number, b: number): boolean => Math.abs(f(a - b)) <= EngineDefaults.WEIGHT_EPSILON
 
 function generateSuggestion(
   category: ProgressionCategory,
@@ -126,7 +147,9 @@ export function calculateProgression(
     })
     .reverse()
 
-  const skipped = countLighterSessions(usable, relativeTime, topSetOf)
+  const lighterSkips = countLighterSessions(usable, relativeTime, topSetOf)
+  // A first lower weight that missed the target is held one session: one bad day is not a new level.
+  const skipped = lighterSkips + countHeldDrop(usable.slice(lighterSkips), targetReps, topSetOf)
   const referenceSets = usable[skipped] ?? []
   const lighterSession: TargetOption | null =
     skipped > 0 ? (() => { const t = topSetOf(usable[0]); return t ? { weight: t.weight, reps: t.reps } : null })() : null

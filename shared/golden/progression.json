@@ -2391,16 +2391,16 @@
             ],
             "expected": {
                 "category": "BUILD_VOLUME",
-                "nextWeight": 75.0,
+                "nextWeight": 85.0,
                 "backOff": null,
                 "suggestion": {
                     "type": "BuildVolume",
-                    "lighterSessionSkipped": false,
+                    "lighterSessionSkipped": true,
                     "reason": {
                         "type": "RepsRemaining",
-                        "repsLeft": 1,
+                        "repsLeft": 9,
                         "targetReps": 10,
-                        "weight": 75.0
+                        "weight": 85.0
                     }
                 },
                 "repsAtNextWeight": 0,
@@ -2408,29 +2408,32 @@
                 "setsToday": 0,
                 "sessionLastWeight": 0.0,
                 "sessionLastReps": 0,
-                "latestWeight": 75.0,
-                "latestReps": 9,
-                "previousWeight": 75.0,
-                "previousReps": 9,
+                "latestWeight": 85.0,
+                "latestReps": 1,
+                "previousWeight": 85.0,
+                "previousReps": 1,
                 "previousSessionSetCount": 2,
-                "lighterSession": null,
-                "staleSessionsCount": 2,
+                "lighterSession": {
+                    "weight": 75.0,
+                    "reps": 9
+                },
+                "staleSessionsCount": 1,
                 "targetMatrix": [
                     {
-                        "weight": 65.0,
-                        "reps": 14
-                    },
-                    {
                         "weight": 75.0,
-                        "reps": 10
+                        "reps": 13
                     },
                     {
                         "weight": 85.0,
-                        "reps": 6
+                        "reps": 10
+                    },
+                    {
+                        "weight": 95.0,
+                        "reps": 7
                     }
                 ],
                 "displayLabel": "SAME TARGET",
-                "displayMessage": "Best: 75kg × 9 · Target: 10 reps (1 remaining)"
+                "displayMessage": "Best: 85kg × 1 · Target: 10 reps (9 remaining) · Last session was lighter, target kept"
             }
         },
         {
@@ -13691,47 +13694,46 @@
                 }
             ],
             "expected": {
-                "category": "BUILD_VOLUME",
-                "nextWeight": 48.0,
+                "category": "READY_TO_OVERLOAD",
+                "nextWeight": 80.0,
                 "backOff": null,
                 "suggestion": {
-                    "type": "BuildVolume",
-                    "lighterSessionSkipped": false,
-                    "reason": {
-                        "type": "RepsRemaining",
-                        "repsLeft": 1,
-                        "targetReps": 12,
-                        "weight": 48.0
-                    }
+                    "type": "OverloadReady",
+                    "targetReps": 12,
+                    "nextWeight": 80.0,
+                    "lighterSessionSkipped": true
                 },
                 "repsAtNextWeight": 0,
                 "daysCount": 4,
                 "setsToday": 0,
                 "sessionLastWeight": 0.0,
                 "sessionLastReps": 0,
-                "latestWeight": 48.0,
-                "latestReps": 11,
-                "previousWeight": 48.0,
-                "previousReps": 11,
+                "latestWeight": 78.0,
+                "latestReps": 14,
+                "previousWeight": 78.0,
+                "previousReps": 14,
                 "previousSessionSetCount": 1,
-                "lighterSession": null,
-                "staleSessionsCount": 1,
+                "lighterSession": {
+                    "weight": 48.0,
+                    "reps": 11
+                },
+                "staleSessionsCount": 0,
                 "targetMatrix": [
                     {
-                        "weight": 46.0,
+                        "weight": 78.0,
                         "reps": 12
                     },
                     {
-                        "weight": 48.0,
+                        "weight": 80.0,
                         "reps": 12
                     },
                     {
-                        "weight": 50.0,
-                        "reps": 10
+                        "weight": 82.0,
+                        "reps": 11
                     }
                 ],
-                "displayLabel": "SAME TARGET",
-                "displayMessage": "Best: 48kg × 11 · Target: 12 reps (1 remaining)"
+                "displayLabel": "NEW TARGET",
+                "displayMessage": "Target: 80kg × 12 · Last session was lighter, target kept"
             }
         },
         {
@@ -23789,16 +23791,16 @@
             ],
             "expected": {
                 "category": "BUILD_VOLUME",
-                "nextWeight": 46.0,
+                "nextWeight": 74.0,
                 "backOff": null,
                 "suggestion": {
                     "type": "BuildVolume",
-                    "lighterSessionSkipped": false,
+                    "lighterSessionSkipped": true,
                     "reason": {
                         "type": "RepsRemaining",
-                        "repsLeft": 4,
+                        "repsLeft": 2,
                         "targetReps": 12,
-                        "weight": 46.0
+                        "weight": 74.0
                     }
                 },
                 "repsAtNextWeight": 0,
@@ -23806,29 +23808,32 @@
                 "setsToday": 0,
                 "sessionLastWeight": 0.0,
                 "sessionLastReps": 0,
-                "latestWeight": 46.0,
-                "latestReps": 8,
-                "previousWeight": 46.0,
-                "previousReps": 8,
+                "latestWeight": 74.0,
+                "latestReps": 10,
+                "previousWeight": 74.0,
+                "previousReps": 10,
                 "previousSessionSetCount": 2,
-                "lighterSession": null,
-                "staleSessionsCount": 4,
+                "lighterSession": {
+                    "weight": 46.0,
+                    "reps": 8
+                },
+                "staleSessionsCount": 3,
                 "targetMatrix": [
                     {
-                        "weight": 42.0,
-                        "reps": 14
+                        "weight": 70.0,
+                        "reps": 13
                     },
                     {
-                        "weight": 46.0,
+                        "weight": 74.0,
                         "reps": 12
                     },
                     {
-                        "weight": 50.0,
-                        "reps": 9
+                        "weight": 78.0,
+                        "reps": 10
                     }
                 ],
                 "displayLabel": "SAME TARGET",
-                "displayMessage": "Best: 46kg × 8 · Target: 12 reps (4 remaining)"
+                "displayMessage": "Best: 74kg × 10 · Target: 12 reps (2 remaining) · Last session was lighter, target kept"
             }
         },
         {
@@ -36030,16 +36035,16 @@
             ],
             "expected": {
                 "category": "BUILD_VOLUME",
-                "nextWeight": 37.5,
+                "nextWeight": 67.5,
                 "backOff": null,
                 "suggestion": {
                     "type": "BuildVolume",
-                    "lighterSessionSkipped": false,
+                    "lighterSessionSkipped": true,
                     "reason": {
                         "type": "RepsRemaining",
-                        "repsLeft": 4,
+                        "repsLeft": 7,
                         "targetReps": 8,
-                        "weight": 37.5
+                        "weight": 67.5
                     }
                 },
                 "repsAtNextWeight": 0,
@@ -36047,29 +36052,32 @@
                 "setsToday": 0,
                 "sessionLastWeight": 0.0,
                 "sessionLastReps": 0,
-                "latestWeight": 37.5,
-                "latestReps": 4,
-                "previousWeight": 37.5,
-                "previousReps": 4,
+                "latestWeight": 67.5,
+                "latestReps": 1,
+                "previousWeight": 67.5,
+                "previousReps": 1,
                 "previousSessionSetCount": 1,
-                "lighterSession": null,
-                "staleSessionsCount": 2,
+                "lighterSession": {
+                    "weight": 37.5,
+                    "reps": 4
+                },
+                "staleSessionsCount": 1,
                 "targetMatrix": [
                     {
-                        "weight": 35.0,
+                        "weight": 65.0,
                         "reps": 10
                     },
                     {
-                        "weight": 37.5,
+                        "weight": 67.5,
                         "reps": 8
                     },
                     {
-                        "weight": 40.0,
-                        "reps": 7
+                        "weight": 70.0,
+                        "reps": 8
                     }
                 ],
                 "displayLabel": "SAME TARGET",
-                "displayMessage": "Best: 37.5kg × 4 · Target: 8 reps (4 remaining)"
+                "displayMessage": "Best: 67.5kg × 1 · Target: 8 reps (7 remaining) · Last session was lighter, target kept"
             }
         },
         {
