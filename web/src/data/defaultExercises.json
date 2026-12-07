@@ -1,0 +1,224 @@
+[
+ {
+  "id": "1",
+  "name": "Machine Incline Chest Press",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 2.5,
+  "weightStepLb": 5.0,
+  "category": "CHEST",
+  "equipment": "MACHINE"
+ },
+ {
+  "id": "4",
+  "name": "Wide-Grip Lat Pulldown",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 5.0,
+  "category": "BACK",
+  "equipment": "MACHINE"
+ },
+ {
+  "id": "2",
+  "name": "Dumbbell Incline Chest Press",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 2.0,
+  "weightStepLb": 5.0,
+  "category": "CHEST",
+  "equipment": "DUMBBELL"
+ },
+ {
+  "id": "7",
+  "name": "Cable Close-Grip Row",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 10.0,
+  "category": "BACK",
+  "equipment": "CABLE"
+ },
+ {
+  "id": "11",
+  "name": "Dumbbell Lateral Raise",
+  "preferredTargetReps": 15,
+  "plannedSets": 3,
+  "weightStepKg": 2.0,
+  "weightStepLb": 5.0,
+  "category": "SHOULDERS",
+  "equipment": "DUMBBELL"
+ },
+ {
+  "id": "55",
+  "name": "Cable Curl",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 10.0,
+  "category": "ARMS",
+  "equipment": "CABLE"
+ },
+ {
+  "id": "58",
+  "name": "Machine Hack Squat",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "MACHINE"
+ },
+ {
+  "id": "24",
+  "name": "Barbell Hip Thrust",
+  "preferredTargetReps": 8,
+  "plannedSets": 3,
+  "weightStepKg": 2.5,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "BARBELL"
+ },
+ {
+  "id": "18",
+  "name": "Barbell Romanian Deadlift",
+  "preferredTargetReps": 8,
+  "plannedSets": 3,
+  "weightStepKg": 2.5,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "BARBELL"
+ },
+ {
+  "id": "25",
+  "name": "Cable Crunch",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 10.0,
+  "category": "CORE",
+  "equipment": "CABLE"
+ },
+ {
+  "id": "26",
+  "name": "Bodyweight Leg Raise",
+  "preferredTargetReps": 15,
+  "plannedSets": 3,
+  "weightStepKg": 0.0,
+  "weightStepLb": 0.0,
+  "progressionMode": "REPS_ONLY",
+  "repsCeiling": 20,
+  "category": "CORE",
+  "equipment": "BODYWEIGHT"
+ },
+ {
+  "id": "51",
+  "name": "Cable Face Pull",
+  "preferredTargetReps": 15,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 10.0,
+  "category": "SHOULDERS",
+  "equipment": "CABLE"
+ },
+ {
+  "id": "52",
+  "name": "Machine Shoulder Press",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 5.0,
+  "category": "SHOULDERS",
+  "equipment": "MACHINE"
+ },
+ {
+  "id": "14",
+  "name": "Cable Triceps Pushdown",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 10.0,
+  "category": "ARMS",
+  "equipment": "CABLE"
+ },
+ {
+  "id": "28",
+  "name": "Dumbbell Biceps Curl",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 2.0,
+  "weightStepLb": 5.0,
+  "category": "ARMS",
+  "equipment": "DUMBBELL"
+ },
+ {
+  "id": "16",
+  "name": "Dumbbell Hammer Curl",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 2.0,
+  "weightStepLb": 5.0,
+  "category": "ARMS",
+  "equipment": "DUMBBELL"
+ },
+ {
+  "id": "19",
+  "name": "Machine Leg Press",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "MACHINE"
+ },
+ {
+  "id": "23",
+  "name": "Dumbbell Bulgarian Split Squat",
+  "preferredTargetReps": 10,
+  "plannedSets": 3,
+  "weightStepKg": 2.0,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "DUMBBELL"
+ },
+ {
+  "id": "20",
+  "name": "Machine Leg Curl",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "MACHINE"
+ },
+ {
+  "id": "22",
+  "name": "Machine Leg Extension",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 5.0,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "MACHINE"
+ },
+ {
+  "id": "web_dumbbell_overhead_triceps_extension",
+  "name": "Dumbbell Overhead Triceps Extension",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 2.0,
+  "weightStepLb": 5.0,
+  "category": "ARMS",
+  "equipment": "DUMBBELL"
+ },
+ {
+  "id": "web_cable_glute_kickback",
+  "name": "Cable Glute Kickback",
+  "preferredTargetReps": 12,
+  "plannedSets": 3,
+  "weightStepKg": 2.5,
+  "weightStepLb": 5.0,
+  "category": "LEGS",
+  "equipment": "CABLE"
+ }
+]
