@@ -40,7 +40,7 @@ Same tone as Android (section 2 of `docs/ai_instructions.md`): neutral, short, f
 exclamation marks, no emoji, final periods on supporting text only. The web app speaks Italian (its user is
 Italian); exercise names stay in English. Every string lives in `src/domain/i18n/strings.ts`, an English and an
 Italian dictionary with `{placeholders}` and plural forms; the English one is the Android wording 1 to 1, and the
-parity and card tests switch to it with `setLocale('en')`. Never write a user-facing string inline. Dates use
+parity and card tests switch to it with `setLocale('en')`. The Italian one uses the Android app's Italian wording (`app/src/main/res/values-it/strings.xml`), so change both together. Never write a user-facing string inline. Dates use
 `it-IT`. Colors are the neutral greyscale in `styles.css`; the only hue is the warm-up orange.
 
 ## Exercises

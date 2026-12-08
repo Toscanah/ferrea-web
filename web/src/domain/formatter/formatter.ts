@@ -3,7 +3,7 @@ import { formatWeight } from '../progression/math'
 
 // Port of GhisaGrammarFormatter, kilograms only.
 
-/** "1 rep" or "8 reps" ("1 ripetizione", "8 ripetizioni"). */
+/** "1 rep" or "8 reps" ("1 rip.", "8 rip."). */
 export const formatReps = (reps: number): string => count(reps, 'rep')
 
 /** "80kg × 8", or "8 reps" when there is no weight. */
