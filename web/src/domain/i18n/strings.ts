@@ -57,6 +57,8 @@ const en = {
   tabLog: 'Log',
   tabHistory: 'History',
   tabBackup: 'Backup',
+  mainNav: 'Main',
+  shareTitle: 'Ferrea backup',
   logTitle: 'Log a set',
   selectExercise: 'Select an exercise',
   pickExercise: 'Pick an exercise',
@@ -88,7 +90,6 @@ const en = {
   noExercisesFound: 'No exercises found',
   adjustSearch: 'Try adjusting your search query.',
   addExercise: 'Add exercise',
-  otherExercises: 'Other exercises',
   name: 'Name',
   category: 'Category',
   weightAndReps: 'Weight & reps',
@@ -142,7 +143,6 @@ const en = {
   importTooNew: 'This backup was created by a newer version of Ferrea',
   confirmReplace: 'Replace all logged sets with the {sets} in this file?',
   // Meta
-  appDescription: 'A simple gym log that shows your next target.',
 } as const
 
 export type StringKey = keyof typeof en
@@ -198,6 +198,8 @@ const it: Record<StringKey, string> = {
   tabLog: 'Registra',
   tabHistory: 'Storico',
   tabBackup: 'Backup',
+  mainNav: 'Principale',
+  shareTitle: 'Backup Ferrea',
   logTitle: 'Registra una serie',
   selectExercise: 'Seleziona un esercizio',
   pickExercise: 'Scegli un esercizio',
@@ -227,7 +229,6 @@ const it: Record<StringKey, string> = {
   noExercisesFound: 'Nessun esercizio trovato',
   adjustSearch: 'Prova a cambiare la ricerca.',
   addExercise: 'Aggiungi esercizio',
-  otherExercises: 'Altri esercizi',
   name: 'Nome',
   category: 'Categoria',
   weightAndReps: 'Peso e rip.',
@@ -278,7 +279,6 @@ const it: Record<StringKey, string> = {
   importInvalid: 'Errore di importazione: formato non valido',
   importTooNew: 'Questo backup è stato creato da una versione più recente di Ferrea',
   confirmReplace: 'Sostituire tutte le serie registrate con le {sets} di questo file?',
-  appDescription: 'Un semplice diario di allenamento che mostra il tuo prossimo obiettivo.',
 }
 
 export type Locale = 'it' | 'en'

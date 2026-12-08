@@ -1,3 +1,4 @@
+import { t } from '../../domain/i18n/strings'
 import type { CardModel } from '../../domain/mappers/cardModel'
 
 /** The card on the Log screen: what to aim for next, in plain data from buildCardModel. */
@@ -11,7 +12,7 @@ export function TargetCard({ model }: { model: CardModel }) {
         </div>
         <div class="card-body center">
           <div class="column">
-            <span class="tag">TARGET</span>
+            <span class="tag">{t('tag_target')}</span>
             <span class="value primary">{model.targetValue}</span>
           </div>
           <p class="caption">{model.hint}</p>
@@ -53,7 +54,7 @@ export function TargetCard({ model }: { model: CardModel }) {
         {body.kind === 'repsTarget' ? (
           <>
             <div class="column">
-              <span class="tag">TARGET</span>
+              <span class="tag">{t('tag_target')}</span>
               <span class="value primary">{body.target}</span>
             </div>
             <p class="caption">{body.caption}</p>

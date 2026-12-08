@@ -20,7 +20,7 @@ export function MoreScreen() {
 
       if (navigator.canShare?.({ files: [file] })) {
         try {
-          await navigator.share({ files: [file], title: 'Ferrea backup' })
+          await navigator.share({ files: [file], title: t('shareTitle') })
         } catch (error) {
           if ((error as DOMException)?.name === 'AbortError') return // the share sheet was closed
           throw error

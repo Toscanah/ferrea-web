@@ -50,7 +50,7 @@ export function App() {
           <MoreScreen />
         </div>
       </main>
-      <nav class="tabbar" aria-label="Main">
+      <nav class="tabbar" aria-label={t('mainNav')}>
         {TABS.map((item) => (
           <button
             key={item.id}
