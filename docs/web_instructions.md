@@ -36,7 +36,7 @@ The progression logic in `web/src/domain` is a port of the Kotlin engines. Files
 
 ## Tone and strings
 
-Same tone as Android (section 2 of `docs/ai_instructions.md`): neutral, short, factual, sentence case, no
+Same tone as Android (section 3 of `docs/ai_instructions.md`): neutral, short, factual, sentence case, no
 exclamation marks, no emoji, final periods on supporting text only. The web app speaks Italian (its user is
 Italian); exercise names stay in English. Every string lives in `src/domain/i18n/strings.ts`, an English and an
 Italian dictionary with `{placeholders}` and plural forms; the English one is the Android wording 1 to 1, and the
